@@ -1,0 +1,9 @@
+mkdir -p ~/discovery_piscine/cell00/ex03
+cd ~/discovery_piscine/cell00/ex03
+
+cat << 'EOF' > count_files.sh
+#!/bin/bash
+find . -maxdepth 1 \( -type f -o -type d \) ! -name "." | wc -l | tr -d ' '
+EOF
+
+chmod +x count_files.sh
