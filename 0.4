@@ -1,0 +1,18 @@
+mkdir -p ~/discovery_piscine/cell00/ex04
+cd ~/discovery_piscine/cell00/ex04
+
+cat << 'EOF' > argv.sh
+#!/bin/bash
+
+if [ $# -eq 0 ]; then
+    echo "No arguments supplied"
+else
+    for arg in "$1" "$2" "$3"; do
+        if [ -n "$arg" ]; then
+            echo "$arg"
+        fi
+    done
+fi
+EOF
+
+chmod +x argv.sh
