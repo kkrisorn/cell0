@@ -1,0 +1,16 @@
+mkdir -p ~/discovery_piscine/cell00/ex05
+cd ~/discovery_piscine/cell00/ex05
+
+cat << 'EOF' > build.sh
+#!/bin/bash
+
+if [ $# -eq 0 ]; then
+    echo "No arguments supplied"
+else
+    for arg in "$@"; do
+        mkdir -p "ex$arg"
+    done
+fi
+EOF
+
+chmod +x build.sh
